@@ -1,46 +1,58 @@
 # Project 06 - AI Flashcard Generator
 
-## Deskripsi
+AI Flashcard Generator adalah aplikasi Streamlit untuk membuat flashcard belajar berdasarkan topik, level, jumlah kartu, dan fokus belajar. Project ini menggunakan Google Gemini API melalui package `google-genai`.
 
-AI Flashcard Generator adalah aplikasi web sederhana yang membantu pengguna membuat flashcard belajar otomatis menggunakan Google Gemini AI.
+## Fitur
 
----
+- Input topik flashcard
+- Pilihan level pembelajar
+- Slider jumlah flashcard
+- Pilihan fokus belajar
+- Validasi input
+- Error handling saat API gagal
+- Output flashcard berisi pertanyaan, jawaban, dan contoh singkat
+
+## Teknologi
+
+- Python 3.13+
+- Streamlit
+- Google Gemini API (`google-genai`)
+- python-dotenv
+- VS Code
+- Virtual Environment
 
 ## Cara Menjalankan
 
+1. Buat virtual environment.
+
 ```bash
-cd project_06_ai_flashcard_generator
+python -m venv venv
 ```
+
+2. Aktifkan virtual environment.
+
+```bash
+venv\Scripts\activate
+```
+
+3. Install dependency.
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Buat file `.env` berdasarkan `.env.example`, lalu isi API key Gemini.
+
+```env
+GEMINI_API_KEY=YOUR_API_KEY
+```
+
+5. Jalankan aplikasi.
 
 ```bash
 streamlit run app.py
 ```
 
----
+## Catatan
 
-## Fitur
-
-- Generate flashcard otomatis
-- Menentukan jumlah flashcard
-- Input topik belajar
-- Menggunakan Google Gemini AI
-
----
-
-## Skill
-
-- Streamlit
-- Google Gemini API
-- Prompt Engineering
-- AI Education
-
----
-
-## Challenge
-
-- Export PDF
-- Export DOCX
-- Copy Flashcard
-- Download TXT
-- Flip Card
-- Riwayat Flashcard
+Jangan upload file `.env` ke repository. File tersebut sudah masuk ke `.gitignore`.
